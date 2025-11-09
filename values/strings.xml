@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaxiAura</string>
+
+    <!-- Navigation -->
+    <string name="tarif">Tarif</string>
+    <string name="map">Carte</string>
+    <string name="profile">Profil</string>
+    <string name="settings">Paramètres</string>
+
+    <!-- Counter Fragment -->
+    <string name="tarif_title">Tarif</string>
+    <string name="currency_mad">MAD</string>
+    <string name="km">km</string>
+    <string name="time">temps</string>
+    <string name="open_close">OPEN / CLOSE</string>
+    <string name="available">DISPONIBLE</string>
+    <string name="occupied">OCCUPÉ</string>
+    <string name="distance">Distance</string>
+
+    <!-- Driver Profile -->
+    <string name="driver_profile_title">Profil Chauffeur</string>
+    <string name="driver_name_default">Nom du Chauffeur</string>
+    <string name="create_profile">Créer votre profil</string>
+    <string name="driver_name">Nom Complet</string>
+    <string name="first_name">Prénom</string>
+    <string name="last_name">Nom</string>
+    <string name="driver_age">Âge</string>
+    <string name="driver_license">Type de Permis (ex: Type B)</string>
+    <string name="driver_id">Matricule</string>
+    <string name="matricule">Matricule</string>
+    <string name="save_profile">Enregistrer le Profil</string>
+    <string name="driver_info">Informations du Chauffeur</string>
+    <string name="driver_icon">Icône chauffeur</string>
+
+    <!-- QR Code -->
+    <string name="qr_code">Code QR</string>
+    <string name="qr_code_driver">QR Code du Chauffeur</string>
+    <string name="qr_code_scan_info">Scannez ce code pour obtenir les informations</string>
+    <string name="qr_code_auto_generated">Code généré automatiquement</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="language">Langue</string>
+    <string name="edit_profile">Modifier le profil</string>
+    <string name="notifications">Notifications</string>
+    <string name="logout">Déconnexion</string>
+    <string name="version">Version 1.0.0</string>
+
+    <!-- Language Selection -->
+    <string name="choose_language">Choisir la langue</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_changed">Langue changée</string>
+
+    <!-- Notifications -->
+    <string name="notifications_enabled">Notifications activées</string>
+    <string name="notifications_disabled">Notifications désactivées</string>
+
+    <!-- Logout -->
+    <string name="logout_title">Déconnexion</string>
+    <string name="logout_confirmation">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="logout_success">Déconnexion réussie</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Map Fragment -->
+    <string name="current_position">Position Actuelle</string>
+    <string name="start_trip">Démarrer le trajet</string>
+    <string name="stop_trip">Arrêter le trajet</string>
+    <string name="center_position">Centrer position</string>
+
+    <!-- Messages -->
+    <string name="fill_all_fields">Veuillez remplir tous les champs</string>
+    <string name="profile_saved">Profil enregistré avec succès</string>
+    <string name="qr_error">Erreur lors de la génération du QR Code</string>
+</resources>

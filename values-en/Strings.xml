@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaxiAura</string>
+
+    <!-- Navigation -->
+    <string name="tarif">Fare</string>
+    <string name="map">Map</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+
+    <!-- Counter Fragment -->
+    <string name="tarif_title">Fare</string>
+    <string name="currency_mad">MAD</string>
+    <string name="km">km</string>
+    <string name="time">time</string>
+    <string name="open_close">OPEN / CLOSE</string>
+    <string name="available">AVAILABLE</string>
+    <string name="occupied">OCCUPIED</string>
+    <string name="distance">Distance</string>
+
+    <!-- Driver Profile -->
+    <string name="driver_profile_title">Driver Profile</string>
+    <string name="driver_name_default">Driver Name</string>
+    <string name="create_profile">Create your profile</string>
+    <string name="driver_name">Full Name</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="driver_age">Age</string>
+    <string name="driver_license">License Type (e.g., Type B)</string>
+    <string name="driver_id">ID Number</string>
+    <string name="matricule">ID Number</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="driver_info">Driver Information</string>
+    <string name="driver_icon">Driver icon</string>
+
+    <!-- QR Code -->
+    <string name="qr_code">QR Code</string>
+    <string name="qr_code_driver">Driver QR Code</string>
+    <string name="qr_code_scan_info">Scan this code to get information</string>
+    <string name="qr_code_auto_generated">Code automatically generated</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="notifications">Notifications</string>
+    <string name="logout">Logout</string>
+    <string name="version">Version 1.0.0</string>
+
+    <!-- Language Selection -->
+    <string name="choose_language">Choose Language</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_changed">Language changed</string>
+
+    <!-- Notifications -->
+    <string name="notifications_enabled">Notifications enabled</string>
+    <string name="notifications_disabled">Notifications disabled</string>
+
+    <!-- Logout -->
+    <string name="logout_title">Logout</string>
+    <string name="logout_confirmation">Do you really want to logout?</string>
+    <string name="logout_success">Logout successful</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Map Fragment -->
+    <string name="current_position">Current Position</string>
+    <string name="start_trip">Start trip</string>
+    <string name="stop_trip">Stop trip</string>
+    <string name="center_position">Center position</string>
+
+    <!-- Messages -->
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="profile_saved">Profile saved successfully</string>
+    <string name="qr_error">Error generating QR Code</string>
+</resources>

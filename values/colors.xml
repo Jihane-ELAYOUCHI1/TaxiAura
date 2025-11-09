@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== COULEURS PRINCIPALES TAXI ========== -->
+    <color name="taxi_yellow">#FFD700</color>
+    <color name="black">#000000</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="blue">#007BFF</color>
+    <color name="green">#28A745</color>
+    <color name="light_blue">#E0F7FF</color>
+    <color name="dark_gray">#343A40</color>
+
+    <!-- ========== COULEURS D'ARRIÈRE-PLAN ========== -->
+    <color name="background">#F5F5F5</color>
+    <color name="background_dark">#1A1D2E</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_dark">#0D1117</color>
+
+    <!-- ========== COULEURS DE TEXTE ========== -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_tertiary">#999999</color>
+    <color name="text_disabled">#CCCCCC</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_on_yellow">#000000</color>
+
+    <!-- ========== COULEURS D'ÉTAT ========== -->
+    <color name="status_available">#28A745</color>
+    <color name="status_occupied">#FF0000</color>
+    <color name="status_offline">#999999</color>
+    <color name="status_warning">#FFC107</color>
+
+    <!-- ========== COULEURS DE BORDURE ========== -->
+    <color name="border_light">#EEEEEE</color>
+    <color name="border_medium">#DDDDDD</color>
+    <color name="border_dark">#999999</color>
+
+    <!-- ========== COULEURS POUR GRADIENTS ========== -->
+    <color name="gradient_yellow_start">#FFD700</color>
+    <color name="gradient_yellow_end">#FFA500</color>
+
+    <!-- ========== COULEURS MATERIAL DESIGN (Compatibilité) ========== -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- ========== COULEURS SEMI-TRANSPARENTES ========== -->
+    <color name="black_overlay">#80000000</color>
+    <color name="white_overlay">#80FFFFFF</color>
+    <color name="yellow_overlay">#80FFD700</color>
+</resources>

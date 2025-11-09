@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_counter">
+
+    <!-- Fragment Compteur (Page principale) -->
+    <fragment
+        android:id="@+id/nav_counter"
+        android:name="com.example.taximeterpro.fragments.CounterFragment"
+        android:label="Compteur"
+        tools:layout="@layout/calculat_trafic_layout" />
+
+    <!-- Fragment Carte -->
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.example.taximeterpro.fragments.MapFragment"
+        android:label="Carte"
+        tools:layout="@layout/current_position_layout" />
+
+    <!-- Fragment Profil/Login -->
+    <fragment
+        android:id="@+id/nav_login"
+        android:name="com.example.taximeterpro.fragments.DriverProfileFragment"
+        android:label="Profil"
+        tools:layout="@layout/profile_fragment_layout" />
+
+    <!-- Fragment Paramètres -->
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.taximeterpro.fragments.SettingsFragment"
+        android:label="Paramètres"
+        tools:layout="@layout/fragment_edit_profile" />
+
+</navigation>

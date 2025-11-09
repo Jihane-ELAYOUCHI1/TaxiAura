@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaxiAura</string>
+
+    <!-- Navigation -->
+    <string name="tarif">التعريفة</string>
+    <string name="map">الخريطة</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="settings">الإعدادات</string>
+
+    <!-- Counter Fragment -->
+    <string name="tarif_title">التعريفة</string>
+    <string name="currency_mad">درهم</string>
+    <string name="km">كم</string>
+    <string name="time">الوقت</string>
+    <string name="open_close">OPEN / CLOSE</string>
+    <string name="available">متاح</string>
+    <string name="occupied">مشغول</string>
+    <string name="distance">المسافة</string>
+
+    <!-- Driver Profile -->
+    <string name="driver_profile_title">ملف السائق</string>
+    <string name="driver_name_default">اسم السائق</string>
+    <string name="create_profile">إنشاء ملفك الشخصي</string>
+    <string name="driver_name">الاسم الكامل</string>
+    <string name="first_name">الاسم الأول</string>
+    <string name="last_name">اللقب</string>
+    <string name="driver_age">العمر</string>
+    <string name="driver_license">نوع الرخصة (مثال: النوع B)</string>
+    <string name="driver_id">رقم التسجيل</string>
+    <string name="matricule">رقم التسجيل</string>
+    <string name="save_profile">حفظ الملف الشخصي</string>
+    <string name="driver_info">معلومات السائق</string>
+    <string name="driver_icon">أيقونة السائق</string>
+
+    <!-- QR Code -->
+    <string name="qr_code">رمز الاستجابة السريعة</string>
+    <string name="qr_code_driver">رمز QR الخاص بالسائق</string>
+    <string name="qr_code_scan_info">امسح هذا الرمز للحصول على المعلومات</string>
+    <string name="qr_code_auto_generated">الرمز تم إنشاؤه تلقائيًا</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="edit_profile">تعديل الملف الشخصي</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="version">الإصدار 1.0.0</string>
+
+    <!-- Language Selection -->
+    <string name="choose_language">اختر اللغة</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_changed">تم تغيير اللغة</string>
+
+    <!-- Notifications -->
+    <string name="notifications_enabled">تم تفعيل الإشعارات</string>
+    <string name="notifications_disabled">تم تعطيل الإشعارات</string>
+
+    <!-- Logout -->
+    <string name="logout_title">تسجيل الخروج</string>
+    <string name="logout_confirmation">هل تريد حقًا تسجيل الخروج؟</string>
+    <string name="logout_success">تم تسجيل الخروج بنجاح</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Map Fragment -->
+    <string name="current_position">الموقع الحالي</string>
+    <string name="start_trip">بدء الرحلة</string>
+    <string name="stop_trip">إيقاف الرحلة</string>
+    <string name="center_position">توسيط الموقع</string>
+
+    <!-- Messages -->
+    <string name="fill_all_fields">يرجى ملء جميع الحقول</string>
+    <string name="profile_saved">تم حفظ الملف الشخصي بنجاح</string>
+    <string name="qr_error">خطأ في إنشاء رمز الاستجابة السريعة</string>
+</resources>

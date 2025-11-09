@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ========== THÈME PRINCIPAL (MODE CLAIR) ========== -->
+    <style name="Theme.TaximeterPro" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Couleurs primaires -->
+        <item name="colorPrimary">@color/taxi_yellow</item>
+        <item name="colorPrimaryVariant">@color/gradient_yellow_end</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Couleurs secondaires -->
+        <item name="colorSecondary">@color/blue</item>
+        <item name="colorSecondaryVariant">@color/light_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Couleurs de fond -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <!-- Couleurs d'erreur -->
+        <item name="colorError">@color/red</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Barre d'action -->
+        <item name="android:statusBarColor">@color/taxi_yellow</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/taxi_yellow</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o">true</item>
+
+        <!-- Texte -->
+        <item name="android:textColorPrimary">@color/background_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!-- ========== THÈME SANS BARRE D'ACTION ========== -->
+    <style name="Theme.TaximeterPro.NoActionBar" parent="Theme.TaximeterPro">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- ========== THÈME MODE SOMBRE ========== -->
+    <style name="Theme.TaximeterPro.Dark" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Couleurs primaires -->
+        <item name="colorPrimary">@color/taxi_yellow</item>
+        <item name="colorPrimaryVariant">@color/gradient_yellow_end</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Couleurs secondaires -->
+        <item name="colorSecondary">@color/blue</item>
+        <item name="colorSecondaryVariant">@color/light_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Couleurs de fond (sombre) -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/card_background_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Couleurs d'erreur -->
+        <item name="colorError">@color/red</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Barre d'action -->
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o">false</item>
+
+        <!-- Texte -->
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/light_gray</item>
+    </style>
+
+    <!-- ========== STYLES DE BOUTONS ========== -->
+
+    <!-- Bouton principal (jaune) -->
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/taxi_yellow</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <!-- Bouton secondaire (contour) -->
+    <style name="Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/taxi_yellow</item>
+        <item name="android:textColor">@color/taxi_yellow</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Bouton danger (rouge) -->
+    <style name="Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/red</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ========== STYLES DE CARTES ========== -->
+    <style name="Card.Elevated" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <style name="Card.Flat" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- ========== STYLES DE TEXTE ========== -->
+    <style name="TextAppearance.Title" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="TextAppearance.Subtitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- ========== STYLES INPUT ========== -->
+    <style name="TextInputLayout.Outlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/taxi_yellow</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="hintTextColor">@color/taxi_yellow</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+
+    <!-- ========== STYLES SWITCH ========== -->
+    <style name="Switch.Custom" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="thumbTint">@color/taxi_yellow</item>
+        <item name="trackTint">@color/light_gray</item>
+    </style>
+
+    <!-- ========== BOTTOM NAVIGATION ========== -->
+    <style name="BottomNavigation" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/taxi_yellow</item>
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+</resources>
